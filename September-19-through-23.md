@@ -1,1 +1,20 @@
 Student Logs
+
+9/19/16
+I made a wiki page on Github in order to upload code, pictures, and 
+videos. I started on the motion machine UI code, I set up all the buttons 
+to their corresponding function. Later in the day, I had problems with 
+my documents, so I could not save any new code; however, I thought
+about the new changes I wanted to do, like add an new function for turning
+off the stairs.
+
+9/20/16
+Today I added my new function that turned off the stairs, and tested my 
+code, which worked. I had some problems with linking the different files 
+together, but I was able to fix some on my own, with minimal help. 
+I also helped my friends with any errors they got on their UI code.
+
+9/22/16
+I combined the Pneumatic Arm and Motion Machine UI. I had to resize the 
+the words to fit on the button. I added a speedometer in order move the arm 
+while the dial is being moved. 
