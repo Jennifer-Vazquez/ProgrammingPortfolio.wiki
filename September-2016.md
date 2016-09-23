@@ -1,1 +1,1 @@
-September 2016
+[September 19-23](https://github.com/Jennifer-Vazquez/ProgrammingPortfolio/wiki/September-19-through-23)
