@@ -1,3 +1,5 @@
+#Pneumatic Arm UI code
+
 ```javascript
 "use strict"; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
 
@@ -43,9 +45,9 @@ function ControlPanelPneumaticArm() {
   
   this.lowerArm = new TextButton(
                                     windowWidth*0.2 - 100, // x position
-									windowHeight*0.5 - 50, // y position
-									200, // width of button
-									100, // height of button
+									windowHeight*0.5 - 50,
+									200,
+									100,
 									"teal", // color of button
 									"Lower Arm", // text on button
 									attrs, // text attributes
@@ -85,32 +87,31 @@ function ControlPanelPneumaticArm() {
 									"pink", // color of button
 									"Electromagnet On", // text on button
 									attrs, // text attributes
-									this.turnOnElectromagnetAction.bind(this), // action to call
-									'rect'); // shape
+									this.turnOnElectromagnetAction.bind(this),									'rect'); 
   this.addActor(this.turnOnElectromagnet); // Adds button "actor" to the scene
   
   this.turnOffElectromagnet = new TextButton(
                                     windowWidth*0.8 - 100, // x position
-									windowHeight*0.5 - 50, // y position
-									200, // width of button
-									100, // height of button
-									"teal", // color of button
-									"Electromagnet Off", // text on button
-									attrs, // text attributes
-									this.turnOffElectromagnetAction.bind(this), // action to call
-									'rect'); // shape
+									windowHeight*0.5 - 50,
+									200,
+									100,
+									"teal",
+									"Electromagnet Off",
+									attrs,
+									this.turnOffElectromagnetAction.bind(this),
+									'rect');
   this.addActor(this.turnOffElectromagnet); // Adds button "actor" to the scene
   
   this.moveToHome = new TextButton(
                                     windowWidth*0.5 - 100, // x position
-									windowHeight*0.7 - 50, // y position
-									200, // width of button
-									100, // height of button
-									"white", // color of button
-									"Home", // text on button
-									attrs, // text attributes
-									this.moveToHomeAction.bind(this), // action to call
-									'rect'); // shape
+									windowHeight*0.7 - 50,
+									200,
+									100, 
+									"white", 
+									"Home", 
+									attrs, 
+									this.moveToHomeAction.bind(this), 
+									'rect'); 
   this.addActor(this.moveToHome);
   
 _inherits(ControlPanelPneumaticArm, Scene); // NECESSARY, DO NOT FORGET - PUT AT END OF CONSTRUCTOR
