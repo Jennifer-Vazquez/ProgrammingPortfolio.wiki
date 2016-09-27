@@ -1,7 +1,7 @@
-```C++
-“use strict"; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
+```javascript
+"use strict"; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
 
-function ControlPanel() {
+function ControlPanelPneumaticArm() {
 	
   /////////////////////////////// BASIC SETUP ///////////////////////////////
 	
@@ -31,129 +31,129 @@ function ControlPanel() {
   
   this.raiseArm = new TextButton(
                                     windowWidth*0.2 - 100, // x position
-                                   windowHeight*0.3 - 50, // y position
-                                   200, // width of button
-                                   100, // height of button
-                                   "pink", // color of button
-                                   "Raise Arm", // text on button
-                                   attrs, // text attributes
-                                   this.raiseArmAction.bind(this), // action to call
-                                   'rect'); // shape
+									windowHeight*0.3 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"pink", // color of button
+									"Raise Arm", // text on button
+									attrs, // text attributes
+									this.raiseArmAction.bind(this), // action to call
+									'rect'); // shape
   this.addActor(this.raiseArm); // Adds button "actor" to the scene
   
   this.lowerArm = new TextButton(
-                                    windowWidth*0.2 - 100,
-                                   windowHeight*0.5 - 50, 
-                                   200, 
-                                   100, 
-                                   "teal", 
-                                   "Lower Arm", 
-                                   attrs, 
-                                   this.lowerArmAction.bind(this), 
-                                   'rect'); 
-  this.addActor(this.lowerArm); 
+                                    windowWidth*0.2 - 100, // x position
+									windowHeight*0.5 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"teal", // color of button
+									"Lower Arm", // text on button
+									attrs, // text attributes
+									this.lowerArmAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.lowerArm); // Adds button "actor" to the scene
   
   this.moveToHighTower = new TextButton(
-                                    windowWidth*0.5 - 100, 
-                                   windowHeight*0.3 - 50, 
-                                   200, 
-                                   100, 
-                                   "teal", 
-                                   "Move to High Tower", 
-                                   attrs, 
-                                   this.moveToHighTowerAction.bind(this), 
-                                   'rect'); 
-  this.addActor(this.moveToHighTower); 
-
+                                    windowWidth*0.5 - 100, // x position
+									windowHeight*0.3 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"teal", // color of button
+									"Move to High Tower", // text on button
+									attrs, // text attributes
+									this.moveToHighTowerAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.moveToHighTower); // Adds button "actor" to the scene
+  
   this.moveToLowTower = new TextButton(
-                                    windowWidth*0.5 - 100, 
-                                   windowHeight*0.5 - 50, 
-                                   200, 
-                                   100, 
-                                   "pink", 
-                                   "Move to Low Tower", 
-                                   attrs, 
-                                   this.moveToLowTowerAction.bind(this),
-                                   'rect'); 
-  this.addActor(this.moveToLowTower); 
+                                    windowWidth*0.5 - 100, // x position
+									windowHeight*0.5 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"pink", // color of button
+									"Move to Low Tower", // text on button
+									attrs, // text attributes
+									this.moveToLowTowerAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.moveToLowTower); // Adds button "actor" to the scene
   
   this.turnOnElectromagnet = new TextButton(
-                                    windowWidth*0.8 - 100, 
-                                   windowHeight*0.3 - 50, 
-                                   200, 
-                                   100, 
-                                   "pink",
-                                   "Electromagnet On",
-                                   attrs,
-                                   this.turnOnElectromagnetAction.bind(this), 
-                                   'rect'); 
-  this.addActor(this.turnOnElectromagnet);
+                                    windowWidth*0.8 - 100, // x position
+									windowHeight*0.3 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"pink", // color of button
+									"Electromagnet On", // text on button
+									attrs, // text attributes
+									this.turnOnElectromagnetAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.turnOnElectromagnet); // Adds button "actor" to the scene
   
   this.turnOffElectromagnet = new TextButton(
-                                    windowWidth*0.8 - 100,
-                                   windowHeight*0.5 - 50,
-                                   200,
-                                   100,
-                                   "teal",
-                                   "Electromagnet Off",
-                                   attrs,
-                                   this.turnOffElectromagnetAction.bind(this),
-                                   'rect');
-  this.addActor(this.turnOffElectromagnet);
+                                    windowWidth*0.8 - 100, // x position
+									windowHeight*0.5 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"teal", // color of button
+									"Electromagnet Off", // text on button
+									attrs, // text attributes
+									this.turnOffElectromagnetAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.turnOffElectromagnet); // Adds button "actor" to the scene
   
   this.moveToHome = new TextButton(
-                                    windowWidth*0.5 - 100,
-		       windowHeight*0.7 - 50,
-		       200,
-		       100,
-		      "white",
-		      "Home",
-		       attrs, 
-		       this.moveToHomeAction.bind(this), 
-		       'rect'); 
-this.addActor(this.moveToHome);
- }
-
-_inherits(ControlPanel, Scene); // NECESSARY, DO NOT FORGET - PUT AT END OF CONSTRUCTOR
+                                    windowWidth*0.5 - 100, // x position
+									windowHeight*0.7 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"white", // color of button
+									"Home", // text on button
+									attrs, // text attributes
+									this.moveToHomeAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.moveToHome);
+  
+_inherits(ControlPanelPneumaticArm, Scene); // NECESSARY, DO NOT FORGET - PUT AT END OF CONSTRUCTOR
 
 ///////////////////////////////// BUTTON SUB FUNCTIONS //////////////////////////////////
 
+
 // Raises arm
-ControlPanel.prototype.raiseArmAction = function() {
-  PNEUMATICARM.master.events.raiseArm();
+
+ControlPanelPneumaticArm.prototype.raiseArmAction = function() {
+  PNEUMATICARM.master.events.raiseArm(); 
 }
 
 // Lowers arm
-ControlPanel.prototype.lowerArmAction = function() {
+ControlPanelPneumaticArm.prototype.lowerArmAction = function() {
   PNEUMATICARM.master.events.lowerArm();
 }
 
 // Moves arm to high tower
-ControlPanel.prototype.moveToHighTowerAction = function() {
+ControlPanelPneumaticArm.prototype.moveToHighTowerAction = function() {
   PNEUMATICARM.master.events.moveToHighTower();
 }
 
 // Moves arm to low tower
-ControlPanel.prototype.moveToLowTowerAction = function() {
+ControlPanelPneumaticArm.prototype.moveToLowTowerAction = function() {
   PNEUMATICARM.master.events.moveToLowTower();
 }
 
 // Turns on the electromagnet
-ControlPanel.prototype.turnOnElectromagnetAction = function() {
+ControlPanelPneumaticArm.prototype.turnOnElectromagnetAction = function() {
   PNEUMATICARM.master.events.turnOnElectromagnet(); 
 }
 
 // Turns off the electromagnet
-ControlPanel.prototype.turnOffElectromagnetAction = function() {
+ControlPanelPneumaticArm.prototype.turnOffElectromagnetAction = function() {
   PNEUMATICARM.master.events.turnOffElectromagnet();
 }
-ControlPanel.prototype.moveToHomeAction = function() {
+ControlPanelPneumaticArm.prototype.moveToHomeAction = function() {
   PNEUMATICARM.master.events.moveToHome();
 }
-
-//This happens when the tablet event finishedAction() is called by the Arduino
-//It simply resumes the scene
-ControlPanel.prototype.finishedAction = function() {
-  stage.resume();
+ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
+	console.log("Curret value of Fslider is " + armDialPosition);
+	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
+	
 }
 ```
