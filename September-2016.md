@@ -5,3 +5,5 @@
 [September 12-16](https://github.com/Jennifer-Vazquez/ProgrammingPortfolio/wiki/September-12-through-16)
 
 [September 19-23](https://github.com/Jennifer-Vazquez/ProgrammingPortfolio/wiki/September-19-through-23)
+
+[September 26-30](https://github.com/Jennifer-Vazquez/ProgrammingPortfolio/wiki/September-26-through-30)
