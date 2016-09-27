@@ -151,9 +151,5 @@ ControlPanelPneumaticArm.prototype.turnOffElectromagnetAction = function() {
 ControlPanelPneumaticArm.prototype.moveToHomeAction = function() {
   PNEUMATICARM.master.events.moveToHome();
 }
-ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
-	console.log("Curret value of Fslider is " + armDialPosition);
-	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
-	
-}
+
 ```
