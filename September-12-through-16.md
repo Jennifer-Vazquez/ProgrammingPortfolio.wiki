@@ -44,54 +44,53 @@ function ControlPanelPneumaticArm() {
   this.addActor(this.raiseArm); // Adds button "actor" to the scene
   
   this.lowerArm = new TextButton(
-                                    windowWidth*0.2 - 100, // x position
+                                    windowWidth*0.2 - 100,
 									windowHeight*0.5 - 50,
 									200,
 									100,
-									"teal", // color of button
-									"Lower Arm", // text on button
-									attrs, // text attributes
-									this.lowerArmAction.bind(this), // action to call
-									'rect'); // shape
-  this.addActor(this.lowerArm); // Adds button "actor" to the scene
+									"teal",
+									"Lower Arm",
+									attrs,
+									this.lowerArmAction.bind(this), 
+									'rect');
+  this.addActor(this.lowerArm); 
   
   this.moveToHighTower = new TextButton(
-                                    windowWidth*0.5 - 100, // x position
-									windowHeight*0.3 - 50, // y position
-									200, // width of button
-									100, // height of button
-									"teal", // color of button
-									"Move to High Tower", // text on button
-									attrs, // text attributes
-									this.moveToHighTowerAction.bind(this), // action to call
-									'rect'); // shape
-  this.addActor(this.moveToHighTower); // Adds button "actor" to the scene
-  
+                                    windowWidth*0.5 - 100,
+									windowHeight*0.3 - 50,
+									200,
+									100,
+									"teal",
+									"Move to High Tower",
+									attrs,
+									this.moveToHighTowerAction.bind(this),
+									'rect');
+  this.addActor(this.moveToHighTower);
+
   this.moveToLowTower = new TextButton(
-                                    windowWidth*0.5 - 100, // x position
-									windowHeight*0.5 - 50, // y position
-									200, // width of button
-									100, // height of button
-									"pink", // color of button
-									"Move to Low Tower", // text on button
-									attrs, // text attributes
-									this.moveToLowTowerAction.bind(this), // action to call
-									'rect'); // shape
-  this.addActor(this.moveToLowTower); // Adds button "actor" to the scene
-  
+                                    windowWidth*0.5 - 100,
+									windowHeight*0.5 - 50,									200,
+									100,
+									"pink",
+									"Move to Low Tower",
+									attrs,
+									this.moveToLowTowerAction.bind(this),
+									'rect');
+  this.addActor(this.moveToLowTower); 
+
   this.turnOnElectromagnet = new TextButton(
                                     windowWidth*0.8 - 100, // x position
-									windowHeight*0.3 - 50, // y position
-									200, // width of button
-									100, // height of button
-									"pink", // color of button
-									"Electromagnet On", // text on button
-									attrs, // text attributes
+									windowHeight*0.3 - 50,
+									200,
+									100,
+									"pink",
+									"Electromagnet On",
+									attrs,
 									this.turnOnElectromagnetAction.bind(this),									'rect'); 
-  this.addActor(this.turnOnElectromagnet); // Adds button "actor" to the scene
+  this.addActor(this.turnOnElectromagnet);
   
   this.turnOffElectromagnet = new TextButton(
-                                    windowWidth*0.8 - 100, // x position
+                                    windowWidth*0.8 - 100, 
 									windowHeight*0.5 - 50,
 									200,
 									100,
