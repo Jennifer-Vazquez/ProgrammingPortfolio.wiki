@@ -24,7 +24,7 @@ I was able to finish the dial but it was a little bit janky with the
 movement, so I had to fix that, but nonetheless it ended up 
 working perfectly with the arm.
 
-#Dial Code for Pneumatic Arm
+#UI Dial Code for Pneumatic Arm
 ```javascript
 In UI:
 var wheelSize = 275;
@@ -41,3 +41,23 @@ ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
 	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
 	
 }
+
+#Hardware Dial Code for Pneumatic Arm
+```C++
+
+In hardware:
+
+void loop() {
+	
+	// Input from UI dial goes from 135 to 405
+	// therfore we did ...
+ if(stepperPosition.changed){
+  dialValue = stepperPosition.value; 
+  dialValue = (dialValue-135.0)/270.0;
+  armStepper.setTargetPositionInRevolutions(dialValue);
+  stepperPosition.changed = false;
+ }
+  armStepper.processMovement();
+	
+}
+```
