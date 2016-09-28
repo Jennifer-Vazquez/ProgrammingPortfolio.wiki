@@ -23,3 +23,21 @@ while the dial is being moved.
 I was able to finish the dial but it was a little bit janky with the
 movement, so I had to fix that, but nonetheless it ended up 
 working perfectly with the arm.
+
+#Dial Code for Pneumatic Arm
+```javascript
+In UI:
+var wheelSize = 275;
+ this.dial = new Speedometer(windowWidth*0.2 - wheelSize/2, windowHeight*.77 -                              wheelSize/2, wheelSize, wheelSize, this.armDialAction.bind(this), 0, 1, 135, 45);
+    //function Speedometer(x, y, width, height, onChange, deadZoneSize, scaler, minAngle, maxAngle)
+this.addActor(this.dial);
+this.speedLabel = new Label(windowWidth*0.3, windowHeight/2 + 150, "Revolutions:\n" + this.dial.posVal + "RPS", attrs);
+ //this.addActor(this.speed);
+  this.addActor(this.speedLabel);
+
+Calls Function in UI:
+ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
+	console.log("Curret value of Fslider is " + armDialPosition);
+	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
+	
+}
