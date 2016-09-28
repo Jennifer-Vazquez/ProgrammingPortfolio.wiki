@@ -20,7 +20,6 @@ the words to fit on the button. I added a speedometer in order move the arm
 while the dial is being moved. 
 
 #9/23/16
-9/23/16
 I was able to finish the dial but it was a little bit janky with the
 movement, so I had to fix that, but nonetheless it ended up 
 working perfectly with the arm.
