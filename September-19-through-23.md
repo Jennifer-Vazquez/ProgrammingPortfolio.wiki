@@ -25,8 +25,8 @@ movement, so I had to fix that, but nonetheless it ended up
 working perfectly with the arm.
 
 #UI Dial Code for Pneumatic Arm
-```javascript
 In UI:
+```javascript
 var wheelSize = 275;
  this.dial = new Speedometer(windowWidth*0.2 - wheelSize/2, windowHeight*.77 -                              wheelSize/2, wheelSize, wheelSize, this.armDialAction.bind(this), 0, 1, 135, 45);
     //function Speedometer(x, y, width, height, onChange, deadZoneSize, scaler, minAngle, maxAngle)
