@@ -21,4 +21,9 @@
                        "Position\n\n0mm                                         200mm", // text
                        {size: windowWidth*0.03, leading: windowHeight*0.09}); // text attributes
   this.addActor(this.fixedSlideLabel); // adds text to scene
+
+ControlPanelMotionMachine.prototype.fixedChangePosition = function(sliderValue) {
+	console.log("Current value of slider" + sliderValue);
+	manager.change(MOTIONMACHINE.master.values.stepperPosition, sliderValue);
+}
 ```
