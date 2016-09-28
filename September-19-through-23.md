@@ -41,13 +41,13 @@ ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
 	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
 	
 }
-
+```
 
 #Hardware Dial Code for Pneumatic Arm
-```c++
+
 
 In hardware:
-
+```c++
 void loop() {
 	
 	// Input from UI dial goes from 135 to 405
