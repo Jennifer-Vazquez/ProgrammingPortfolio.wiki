@@ -18,3 +18,9 @@ I also helped my friends with any errors they got on their UI code.
 I combined the Pneumatic Arm and Motion Machine UI. I had to resize the 
 the words to fit on the button. I added a speedometer in order move the arm 
 while the dial is being moved. 
+
+#9/23/16
+9/23/16
+I was able to finish the dial but it was a little bit janky with the
+movement, so I had to fix that, but nonetheless it ended up 
+working perfectly with the arm.
