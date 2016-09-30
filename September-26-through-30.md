@@ -28,3 +28,5 @@ ControlPanelMotionMachine.prototype.fixedChangePosition = function(sliderValue) 
 	manager.change(MOTIONMACHINE.master.values.stepperPosition, sliderValue);
 }
 ```
+#September 29
+I finished the info button for the Motion Machine and Pneumatic Arm. I got screenshots of the CAD Motion Machine and Pneumatic Arm. 
