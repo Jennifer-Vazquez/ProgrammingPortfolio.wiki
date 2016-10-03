@@ -1,6 +1,6 @@
 #Student Logs
 
-9/26/16
+##9/26/16
 I included the console opening scene and the instructions scene into
 my UI. I attempted to print the value of the dial on the scene, however
 it was defined with 0 so changing it wasn’t doing anything. The 
@@ -8,7 +8,7 @@ mentor told me that he would do more research on how to properly
 do the dial value, so I decided to move onto the slider for the Motion
 Machine.
 
-9/27/16
+##9/27/16
 I completely the Motion Machine slider code. I tested it and it 
 wasn’t running smoothly so I changed steedystepper, to flexystepper
 which should make it run better. However, when I tested it once again
@@ -17,18 +17,18 @@ then continue to it’s destination. The mentor told me that my code should
 be working, that he had seen the exact code I had with other students, so I
 was told to move on. 
 
-9/28/16
+##9/28/16
 I worked on the admin button for the majority of the day. It was 
 giving me errors with the BCSketch because I needed to add that in 
 order to include the admin button.
 
-9/29/16
+##9/29/16
 I was able to fix the issue I had with the BCSketch and which allowed
 me to include the admin button with no errors. I also finished the 
 info button for the Motion Machine and Pneumatic Arm. Then finally
 I got screenshots of the CAD Motion Machine and Pneumatic Arm. 
 
-9/30/16 
+##9/30/16 
 I attempted to include the demo scene, it was a little bit confusing
 because I needed to make new functions in my sketch file; however, 
 I was able to complete the demo scene for the Motion Machine and Pneumatic
