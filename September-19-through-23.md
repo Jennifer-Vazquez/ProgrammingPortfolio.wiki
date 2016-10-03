@@ -1,4 +1,4 @@
-Student Logs
+##Student Logs
 
 #9/19/16
 I made a wiki page on Github in order to upload code, pictures, and 
