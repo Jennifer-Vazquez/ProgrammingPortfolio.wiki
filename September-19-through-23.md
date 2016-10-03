@@ -24,7 +24,7 @@ I was able to finish the dial but it was a little bit janky with the
 movement, so I had to fix that, but nonetheless it ended up 
 working perfectly with the arm.
 
-#UI Dial Code for Pneumatic Arm
+#Dial Code for Pneumatic Arm
 In UI:
 ```javascript
 var wheelSize = 275;
@@ -42,9 +42,6 @@ ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
 	
 }
 ```
-
-#Hardware Dial Code for Pneumatic Arm
-
 
 In hardware:
 ```c++
