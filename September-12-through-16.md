@@ -1,7 +1,29 @@
+#Student Logs
+
+##9/12/16
+Today I listened to a lecture about UI. 
+I completed the pneumatic arm code since there was small
+errors that could not make the code run properly, but Ixchel, Juliet,
+I fixed it.
+
+##9/13/16 
+I relearned how to use Git CMD to push my updated text file to git. 
+I also commented my code for the pneumatic arm, and also refined it to
+make it more clear and organized. Then I reviewed my 
+performance review sheet with Mr.Stewart. 
+
+##9/15/16
+I worked on the UI for the pneumatic arm. I also learned how to change
+the colors of the buttons to colors that were not technically defined in 
+that file. 
+
+##9/16/16
+I worked on the UI for the arm, and made sure that each button did what
+it was suppose to do. I had a lot of trouble uploading new code, but Ian
+helped me with that.
+
 #Pneumatic Arm Code
 ```C++
-
-
 //////////////////////////////////////////////////////////
 //                   Pneumatic Arm Code                 //
 //                   by Jennifer Vazquez                //
