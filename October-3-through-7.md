@@ -25,6 +25,4 @@ tablet::events::finishDemo();
   
   }
 
-
-}
 ```
