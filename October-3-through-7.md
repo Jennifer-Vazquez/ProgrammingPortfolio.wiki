@@ -1,3 +1,5 @@
+#Demo Loading Scene
+In Hardware:
 ```javascript
 void events::motionMachineDemo() {
   if (digitalRead (homeSensor) == HIGH) {
@@ -26,7 +28,7 @@ tablet::events::finishDemo();
   }
 
 ```
-##In Control Panel:
+In Control Panel:
 ```javascript
   //Motion Machine Demo
   var startSceneButtons = ["Play Game", "Demo"];
