@@ -26,6 +26,8 @@ void events::motionMachineDemo() {
 tablet::events::finishDemo();
   
   }
+```
+
 In COMM File:
 ```
     def tablet():
@@ -33,6 +35,7 @@ In COMM File:
             finishDemo
             finishAction
 ```
+
 In Control Panel:
 ```javascript
   //Motion Machine Demo
