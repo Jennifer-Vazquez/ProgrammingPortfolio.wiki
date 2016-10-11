@@ -1,3 +1,35 @@
+#Students Logs
+
+##10/5/16
+I left for San Francisco.
+
+##10/6/16
+I went to AutoDesk and they gave us the tour. Then we had a
+Workshop of their software, we were taught how to do a chair
+Then we went to the Exploratorium. This was probably my 
+favorite place to visit because I was able to interact with concepts 
+I found interesting. Then after the Exploratorium, our group went 
+to the Golden Gate Bridge. 
+
+##10/7/16
+We visited the Walt Disney Family Museum, which I loved, 
+Because I was able to see the progress Walt’s success. 
+After visiting the Walt Disney Family Museum, we traveled to 
+AstroStudios, where they showed us their product designs for 
+Companies.Then we went to SAP International, which is a 
+software manufacturer, the environment was very open and 
+carefree yet they still were professional and efficient. 
+We ended the day by going to the Computer History Museum, I loved
+This place because I was able to explore more about the development 
+Of computers.
+
+##10/8/16
+We started the day by going to Modern Art Museum, each floor had 
+a different concept. I enjoyed reading the description of the art work 
+and seeing their inspiration. After we went to Musee Mechanique,
+which is just an arcade. After playing for a bit, my friends and
+I watched the Blue Angels.
+
 #Demo Loading Scene
 In Hardware:
 ```javascript
