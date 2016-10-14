@@ -7,13 +7,13 @@ required more work. We uploaded code to the console to see
 if anything works because there was UI made for the console 
 but it didn't make anything move. 
 
-#10/11/16
+##10/11/16
 My group and I tried to figure out the Rings State because
 it was the only one with code. However we had trouble uploading
 to the board because it gave us an error that AMIB2(our main board) 
 was not the master. 
 
-#10/13/16
+##10/13/16
 My group and I decided to take the Rings out of its position to 
 take a closer look at the hardware, to make sure everything was 
 connected; not everything was connected, so that's why the code 
