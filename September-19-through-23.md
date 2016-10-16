@@ -60,4 +60,3 @@ void loop() {
 }
 ```
 [Pneumatic Arm Dial Video](https://youtu.be/ZqZp46rF3f8)
-[Pneumatic Arm Dial](http://imgur.com/IFadcsu)
