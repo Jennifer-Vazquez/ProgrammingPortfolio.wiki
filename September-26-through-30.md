@@ -65,3 +65,4 @@ ControlPanelMotionMachine.prototype.fixedChangePosition = function(sliderValue) 
 	manager.change(MOTIONMACHINE.master.values.stepperPosition, sliderValue);
 }
 ```
+[Motion Machine Slider Video](https://youtu.be/qtewvOr2G_k)
