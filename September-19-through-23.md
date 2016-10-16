@@ -59,5 +59,5 @@ void loop() {
 	
 }
 ```
-![Pneumatic Arm DIal](Desktop/Pneumatic Arm Dial)
+
 [Pneumatic Arm Dial Video](https://youtu.be/ZqZp46rF3f8)
