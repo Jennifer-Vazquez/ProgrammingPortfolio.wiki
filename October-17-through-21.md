@@ -21,6 +21,13 @@ this was the problem but with further investigation, only port 4
 was responding to our code, which lead us to think there was more 
 hardware issues. 
 
+##10/19/16
+The entire day was spent trying to figure the slave manager issue.
+Juliet, Ixchel and I worked with Mr.Stewart to figure out if there
+was an issue with the comm file or with the version of gen.py.
+
+##10/20/16
+We could not work on 
 #Rings Code
 ```c++
 #include "states.h"
