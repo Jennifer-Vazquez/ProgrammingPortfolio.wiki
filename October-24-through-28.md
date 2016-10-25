@@ -17,3 +17,96 @@ home sensor at the bottom of the spinny lifter wasn't working properly.
 This led us to believe that the sensor was broken, Mr.Stewart told us
 that maybe it was not getting any current; However, when we connected 
 a different sensor it was getting current through. 
+
+#SpinnyLifter Code
+```c++
+#include "states.h"
+#include <FlexyStepper.h>
+
+namespace SPINNYLIFTER {
+
+// NOTE: all of {setup, enter, loop, exit} are optional
+const byte BALL_LIFTER = 9;
+const byte SPINNY_HOME_PS = 24;
+const byte SPINNY_EXIT_PS = 25;
+const byte SPINNY_LIFTER_PS = 23;
+const byte PASSIVE_EXIT_PS = 26; //blue and yellow 
+
+//includes ball lifter
+
+FlexyStepper spinnyStepper;
+int spinnyPort = 1;
+
+const int microstepping = 8;
+const float transmission = 3.2;
+/*void startMovement():
+  digitalWrite(   )*/
+
+
+void setup() {
+  // do setup!
+  // things like pinMode, configure steppers, etc.
+  pinMode(SPINNY_HOME_PS, INPUT_PULLUP);
+  pinMode(SPINNY_EXIT_PS, INPUT_PULLUP);
+  pinMode(SPINNY_LIFTER_PS, INPUT_PULLUP);
+  pinMode(PASSIVE_EXIT_PS, INPUT_PULLUP);
+  pinMode(BALL_LIFTER, OUTPUT);
+  
+  spinnyStepper.connectToPort(spinnyPort);
+  spinnyStepper.enableStepper();
+  spinnyStepper.setStepsPerRevolution(200 * microstepping * transmission);
+  spinnyStepper.setSpeedInRevolutionsPerSecond(1);
+  spinnyStepper.setAccelerationInRevolutionsPerSecondPerSecond(0.1);
+  spinnyStepper.moveToHomeInRevolutions(-1, 1, 1, SPINNY_HOME_PS);
+
+
+}
+
+void enter() {
+  // called when state is entered
+  // turn on steppers, maybe home steppers, etc.
+  digitalWrite(BALL_LIFTER, LOW);
+  spinnyStepper.disableStepper();
+}
+
+void loop() {
+  // called in a loop continuously while in this state
+  // monitor sensors, etc.
+  /*
+  if (digitalRead(SPINNY_LIFTER_PS) == LOW)
+  {
+    spinnyStepper.setTargetPositionRelativeInRevolutions(100.0);
+    while (digitalRead(SPINNY_EXIT_PS) == HIGH) {
+      spinnyStepper.processMovement();
+    }
+    spinnyStepper.setTargetPositionToStop();
+    while (!spinnyStepper.processMovement());
+  }
+  */
+}
+
+
+void exit() {
+  // called when state is exited
+  // disable steppers, let gate up, etc.
+  spinnyStepper.disableStepper();
+}
+
+// now you have to implement the various events
+
+void events::startMovement() {
+  digitalWrite(BALL_LIFTER, LOW);
+  digitalWrite(BALL_LIFTER, HIGH);
+  delay(5000);
+  digitalWrite(BALL_LIFTER, LOW);
+   //if (digitalRead(SPINNY_LIFTER_PS) == LOW) {
+  spinnyStepper.enableStepper();
+  //spinnyStepper.setStepsPerRevolution(200 * microstepping * transmission);
+   spinnyStepper.moveRelativeInRevolutions(-7);
+  //spinnyStepper.moveToPositionInRevolutions(-7);
+  spinnyStepper.disableStepper();  
+  //}
+}
+
+}
+```
