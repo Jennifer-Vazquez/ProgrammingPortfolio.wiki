@@ -16,7 +16,7 @@ Today, Dalton and I tried to add the sensors in the code, but the
 home sensor at the bottom of the spinny lifter wasn't working properly.
 This led us to believe that the sensor was broken, Mr.Stewart told us
 that maybe it was not getting any current; However, when we connected 
-a different sensor it was getting current through. 
+a different sensor it was getting current through it. 
 
 #SpinnyLifter Code
 ```c++
