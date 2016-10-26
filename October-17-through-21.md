@@ -27,7 +27,10 @@ Juliet, Ixchel and I worked with Mr.Stewart to figure out if there
 was an issue with the comm file or with the version of gen.py.
 
 ##10/20/16
-We could not work on 
+We could not work on the code because Mr.Stewart was trying to figure
+out the error with the slavemanager, but I helped set up for the 
+open house during sixth. 
+
 #Rings Code
 ```c++
 #include "states.h"
