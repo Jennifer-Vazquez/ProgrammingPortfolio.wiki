@@ -110,3 +110,54 @@ void events::startMovement() {
 
 }
 ```
+
+
+Code We May Need
+```c++  
+  if(digitalRead(RESET_PIN)==0)
+  {redStepper.enableStepper();
+  redStepper.moveToHomeInRevolutions(-1,1,1,RED_HOMING_SENSOR);
+  blueStepper.enableStepper();
+
+    digitalWrite(LEDS_PIN,LOW);
+  blueStepper.moveRelativeInRevolutions(-12);
+  delay(1500);
+  //blueStepper.processMovement();
+  
+  redStepper.moveRelativeInRevolutions(0.5);
+  delay(500);
+  redStepper.moveRelativeInRevolutions(-0.5);
+  delay(1000);
+
+  blueStepper.moveRelativeInRevolutions(-5);
+  delay(1500);
+
+  blueStepper.moveRelativeInRevolutions(16.5);
+  delay(2000);
+  digitalWrite(LEDS_PIN,HIGH);
+
+  blueStepper.disableStepper();
+  redStepper.disableStepper();
+  }
+
+  if(angleStepperVal.changed)
+  {
+    manager.print("angleStepperVal changed to ");
+    manager.println(angleStepperVal.value, DEC);
+
+    float angleVal = constrain(((float) angleStepperVal.value) / 1600.0f, 0, 1.0f);
+    redStepper.setTargetPositionInRevolutions(angleVal);
+
+    angleStepperVal.changed = false;
+  }
+
+  if(distStepperVal.changed)
+  {
+    manager.print("distStepperVal changed to ");
+    manager.println(distStepperVal.value, DEC);
+
+    blueStepper.setTargetPositionInMillimeters(distStepperVal.value);
+
+    distStepperVal.changed = false;
+  }
+```
