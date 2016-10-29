@@ -18,6 +18,27 @@ This led us to believe that the sensor was broken, Mr.Stewart told us
 that maybe it was not getting any current; However, when we connected 
 a different sensor it was getting current through it. 
 
+#10/27/16
+Dalton and I learned how to use the testing board to find any faulty 
+hardware because we needed to test the sensor at the bottom of spinny lifter.
+After using the board, we finally realized that the sensor does work, however
+it is positioned in a position where the ball can not be sensed. We will be 
+meeting with hardware to find out the best possible way to fix the issue. 
+Dalton and I continued to test the sensors but for the cars, and I set up 
+all the sensors in the code. After I tried making sense of the testing code 
+there was for the cars, but it was code that I have never seen in my life so 
+it was a bit difficult. 
+
+#10/28/16
+I tried setting up the cpp file for swing arms, but it gave me an error later
+in the day so I decided to delete the file. It ended up not being the problem,
+but it was not a big deal because the progress on that file was so little. Mr.Stewart
+explained to me the LCD screen and Adafruit information, I was looking at Console
+11 code to see how the electromagnets were used in the code. Finally the end of the day
+was spent trying to make the slider HW code for the rings state(blue stepper), after 
+setting up that code, the UI seemed to not match the HW, but with further investigation 
+there was no states file in the UI. 
+
 #SpinnyLifter Code
 ```c++
 #include "states.h"
