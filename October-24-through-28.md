@@ -1,6 +1,6 @@
 #Student Logs
 
-#10/24/16
+##10/24/16
 My group and I got the spinny lifter working, we got it 
 to spin a certain amount of revolutions but we couldn't completely
 finish because we need more sensors. We wanted to include
@@ -11,14 +11,14 @@ I split up to get more work done, so Dalton and I are working on the
 coding and hardware and Ixchel and Juliet are working on the 
 UI.
 
-#10/25/16
+##10/25/16
 Today, Dalton and I tried to add the sensors in the code, but the 
 home sensor at the bottom of the spinny lifter wasn't working properly.
 This led us to believe that the sensor was broken, Mr.Stewart told us
 that maybe it was not getting any current; However, when we connected 
 a different sensor it was getting current through it. 
 
-#10/27/16
+##10/27/16
 Dalton and I learned how to use the testing board to find any faulty 
 hardware because we needed to test the sensor at the bottom of spinny lifter.
 After using the board, we finally realized that the sensor does work, however
@@ -29,7 +29,7 @@ all the sensors in the code. After I tried making sense of the testing code
 there was for the cars, but it was code that I have never seen in my life so 
 it was a bit difficult. 
 
-#10/28/16
+##10/28/16
 I tried setting up the cpp file for swing arms, but it gave me an error later
 in the day so I decided to delete the file. It ended up not being the problem,
 but it was not a big deal because the progress on that file was so little. Mr.Stewart
